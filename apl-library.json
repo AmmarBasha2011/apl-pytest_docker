@@ -1,0 +1,20 @@
+{
+  "name": "pytest_docker",
+  "package": "pytest-docker",
+  "version": "1.0.0",
+  "title": "مكتبة pytest_docker — مكتبة pytest_docker للغة APL للغة APL",
+  "description": "مكتبة pytest_docker للغة APL. كلمات عربية للغة APL تلف حزمة pytest_docker.",
+  "entry": "pytest_docker_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytest-docker"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pytest_docker"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_docker"
+}
